@@ -13,7 +13,7 @@ kubejs/              KubeJS 脚本与资源
   startup_scripts/   启动脚本
 options.txt          游戏内设置
 mods.manifest.json   模组清单（46 个，含 SHA1 / 下载地址）
-pack.json            整合包元数据（版本、加载器、材质包清单）
+pack.json            整合包元数据（版本、加载器、包图标）
 ```
 
 ## mods.manifest.json
@@ -38,5 +38,5 @@ pack.json            整合包元数据（版本、加载器、材质包清单�
 ## 未包含
 
 - 存档、日志、崩溃报告
-- 材质包（清单见 `pack.json` 的 `resourcepacks`，体积约 110 MB，需自行放入 `resourcepacks/`）
+- 材质包需自行下载放入 `resourcepacks/`（不随整合包分发）
 - 原版客户端 jar（启动器自动下载）

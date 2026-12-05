@@ -28,7 +28,7 @@
 - `kubejs/` — 脚本与资源
 - `options.txt` — 游戏设置
 - `mods.manifest.json` — 46 个模组的清单、校验值与下载地址
-- `pack.json` — 版本、加载器、材质包清单
+- `pack.json` — 版本、加载器、包图标
 
 重新打包方法见 [`source/README.md`](source/README.md)。
 
