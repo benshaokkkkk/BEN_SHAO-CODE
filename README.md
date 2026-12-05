@@ -15,7 +15,3 @@ Minecraft **1.21.1** · NeoForge **21.1.268** · 以 Create **6.0.10** 为核心
 - Complementary Reimagined r5.10 光影
 - 2 个 FTB 模组（连锁破坏、FTB Library）Modrinth 无源，已内置在 overrides 中
 
-## 未包含
-
-- 存档、日志、崩溃报告
-- 材质包（零雾构想、cym create PBR、CozyUI，约 110 MB，请自行安装）
