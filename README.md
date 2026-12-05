@@ -1,4 +1,6 @@
 # 重生之搞机之王
+<img width="1280" height="800" alt="背景1" src="https://github.com/user-attachments/assets/866ad07d-1ec0-41c9-88f8-07ef45a5f28f" />
+
 
 
 Minecraft **1.21.1** · NeoForge **21.1.268** · 以 Create **6.0.10** 为核心
