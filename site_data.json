@@ -18,12 +18,5 @@
    "性能优化": 7
   }
  },
- "release": {
-  "tag": "v1.1.0-by",
-  "name": "重生之搞机之王 1.1.0-by · 轻量高帧版",
-  "date": "2026-12-05",
-  "asset": "chongsheng-gaoji-zhiwang-1.1.0-by.mrpack",
-  "size": 2.0,
-  "url": "https://github.com/benshaokkkkk/MC-CODE/releases/download/v1.1.0-by/chongsheng-gaoji-zhiwang-1.1.0-by.mrpack"
- }
+ "release": null
 }
