@@ -12,7 +12,7 @@ kubejs/              KubeJS 脚本与资源
   server_scripts/    服务端脚本
   startup_scripts/   启动脚本
 options.txt          游戏内设置
-mods.manifest.json   模组清单（39 个，含 SHA1 / 下载地址）
+mods.manifest.json   模组清单（46 个，含 SHA1 / 下载地址）
 pack.json            整合包元数据（版本、加载器、材质包清单）
 ```
 
