@@ -73,15 +73,37 @@ const VERSIONS = [
   {g:"版本", t:"v1.0.0", d:"首发版 · 2026-12-05", url:"changelog.html", k:"1.0.0 首发"},
 ];
 
+/* ---------- 模组数据：实时拉取 MC-CODE 仓库清单，失败回退本地快照 ---------- */
+window.__classifyMod = function(m){
+  const n = (m.name||"") + (m.file||"");
+  if(/钠|锂|FerriteCore|ModernFix|Lithium|ImmediatelyFast|Clumps|实体渲染|Sodium/i.test(n)) return "性能优化";
+  if(/JEI|小地图|世界地图|苹果皮|键位冲突|输入法|鼠标手势|玉|Jade|Cozy|渲染机制优化|transition/i.test(n)) return "界面显示";
+  if(/FTB|ftb/.test(n)) return "FTB 系列";
+  if(/architectury|cloth|curios|kotlin|KotlinForForge|mezz|Searchables|犀牛|Rhino|kubejs|KubeJS|Flywheel|flywheel|ponder|Ponder|Polymorph|配方多态|Colorwheel|色轮/i.test(n)) return "前置库";
+  return "机械生态";
+};
 let MODS = null;
-async function loadMods(){
+window.__loadMods = async function(){
   if(MODS !== null) return MODS;
   try{
-    const res = await fetch("mods_data.json");
-    MODS = res.ok ? await res.json() : [];
-  }catch(e){ MODS = []; }
+    const res = await fetch("https://raw.githubusercontent.com/benshaokkkkk/MC-CODE/main/source/mods.manifest.json");
+    if(res.ok){
+      const man = await res.json();
+      MODS = (man.mods||[]).map(m => ({
+        name:m.name, file:(m.file||"").replace("mods/",""),
+        src:m.source==="bundled"?"内置":"Modrinth",
+        url:m.url||"", cat:__classifyMod({name:m.name,file:m.file}),
+      }));
+    }
+  }catch(e){}
+  if(!MODS || !MODS.length){
+    try{
+      const res = await fetch("mods_data.json");
+      MODS = res.ok ? await res.json() : [];
+    }catch(e){ MODS = []; }
+  }
   return MODS;
-}
+};
 
 let INDEX = null;
 async function buildIndex(){
