@@ -10,7 +10,7 @@ import json, pathlib, urllib.request
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
 SRC = ROOT / "source"
-REPO = "benshaokkkkk/BEN_SHAO-CODE"
+REPO = "benshaokkkkk/MC-CODE"
 
 
 def classify(name: str, file: str) -> str:
