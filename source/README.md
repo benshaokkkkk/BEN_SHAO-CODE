@@ -32,7 +32,7 @@ pack.json            整合包元数据（版本、加载器、材质包清单�
 1. 按 `mods.manifest.json` 生成 `modrinth.index.json`：
    - `files` 收录 `source = modrinth` 的条目（`path`、`hashes.sha1/sha512`、`downloads`、`fileSize`）
    - `dependencies` 填 `pack.json` 里的 `minecraft` / `neoforge`
-2. `overrides/` 放入：`config/`、`defaultconfigs/`、`kubejs/`、`options.txt`、`shaderpacks/`，以及 `source = bundled` 的模组 jar（放到 `overrides/mods/`）
+2. `overrides/` 放入：`config/`、`defaultconfigs/`、`kubejs/`、`options.txt`、`shaderpacks/`、`pack.png`（包图标，复制仓库根目录的 `logo-icon-512.png` 并重命名，`modrinth.index.json` 的 `icon` 字段填 `pack.png`），以及 `source = bundled` 的模组 jar（放到 `overrides/mods/`）
 3. 把 `modrinth.index.json` 和 `overrides/` 一起 zip 成 `.mrpack` 即可
 
 ## 未包含
