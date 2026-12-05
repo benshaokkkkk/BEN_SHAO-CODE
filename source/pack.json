@@ -12,25 +12,5 @@
     "bundledMods":  2,
     "artifact":  "重生之搞机之王-1.1.0-by.mrpack",
     "resourcepacks":  [
-                          {
-                              "file":  "!!§r§f§l 零雾构想 v5003 §7- 2025-10-02 §0.zip",
-                              "size":  40982353,
-                              "sha1":  "f2e53c73883adf12ac1b271391f0557c1a1811af"
-                          },
-                          {
-                              "file":  "cym create PBR §a2026.11.24.zip",
-                              "size":  31451627,
-                              "sha1":  "8799c99d931912bda7af8f0a4100a0468a1c447f"
-                          },
-                          {
-                              "file":  "cym create PBR武器工具 拓展.zip",
-                              "size":  1580174,
-                              "sha1":  "2eda9d06bad051f48764621dddb839e75ad883c3"
-                          },
-                          {
-                              "file":  "§cCozyUI§b+ §7v1.10 §0.zip",
-                              "size":  41002293,
-                              "sha1":  "f2d3ec590d99a2706ce08bf73bea35df98836591"
-                          }
                       ]
 }
