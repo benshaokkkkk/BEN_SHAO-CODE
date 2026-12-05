@@ -1,16 +1,16 @@
 {
     "name":  "重生之搞机之王",
-    "versionId":  "1.0.0",
+    "versionId":  "1.1.0-by",
     "game":  "minecraft",
     "dependencies":  {
                          "minecraft":  "1.21.1",
                          "neoforge":  "21.1.268"
                      },
     "summary":  "以机械动力（Create 6.0.10）为核心的 NeoForge 1.21.1 整合包",
-    "modCount":  39,
-    "modrinthMods":  37,
+    "modCount":  46,
+    "modrinthMods":  44,
     "bundledMods":  2,
-    "artifact":  "重生之搞机之王-1.0.0.mrpack",
+    "artifact":  "重生之搞机之王-1.1.0-by.mrpack",
     "resourcepacks":  [
                           {
                               "file":  "!!§r§f§l 零雾构想 v5003 §7- 2025-10-02 §0.zip",
