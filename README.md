@@ -1,12 +1,24 @@
+<div align="center">
+  <img src="logo.png" width="240" alt="重生之搞机之王 Logo"/>
+</div>
+
 # 重生之搞机之王
 
-Minecraft **1.21.1** · NeoForge **21.1.268** · 以 Create **6.0.10** 为核心
+<div align="center">
+
+![重生之搞机之王](banner.png)
+
+**Minecraft 1.21.1 · NeoForge 21.1.268 · 以 Create 6.0.10 为核心**
+
+**46 个模组 · 机械动力及 15 个附属 · 轻量高帧版**
+
+</div>
 
 ## 下载安装
 
-在 [Releases](../../releases) 页面下载 `chongsheng-gaoji-zhiwang-1.0.0.mrpack`，**直接拖进 PCL2 / HMCL** 启动器窗口，按提示确认安装即可。
+在 [Releases](../../releases) 页面下载 `重生之搞机之王-1.1.0-by.mrpack`，**直接拖进 PCL2 / HMCL** 启动器窗口，按提示确认安装即可。
 
-首次启动会自动从 Modrinth 下载模组（PCL2 内可切换下载源）。
+首次启动会自动从 Modrinth 下载模组（PCL2 内可切换下载源）。两个 FTB 模组（FTB Library、FTB Ultimine 连锁破坏）来自 CurseForge，已内置在包内，无需联网下载。
 
 ## 源码
 
@@ -37,4 +49,4 @@ Minecraft **1.21.1** · NeoForge **21.1.268** · 以 Create **6.0.10** 为核心
 - KubeJS 网页服务已关闭，并清空了泄露的 auth 密钥
 - 新增 `.gitignore`
 
-> 本分支的 `.mrpack` 还没有重新打包，按 [`source/README.md`](source/README.md) 的方法打包后再发布。
+> **1.1.0-by 的 `.mrpack` 已发布**：在 [Releases](../../releases) 页面下载 `重生之搞机之王-1.1.0-by.mrpack`，拖进 PCL2 / HMCL 安装即可。

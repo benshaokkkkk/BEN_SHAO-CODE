@@ -2,6 +2,7 @@
     "name":  "重生之搞机之王",
     "versionId":  "1.1.0-by",
     "game":  "minecraft",
+    "icon":  "pack.png",
     "dependencies":  {
                          "minecraft":  "1.21.1",
                          "neoforge":  "21.1.268"
