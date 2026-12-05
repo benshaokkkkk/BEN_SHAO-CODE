@@ -1,7 +1,7 @@
 /* ===== 共享脚本：主题切换（方块扩张）· 全局搜索 · 贡献者 · 滚动动效 ===== */
 (function(){
 "use strict";
-const REPO = "benshaokkkkk/BEN_SHAO-CODE";
+const REPO = "benshaokkkkk/MC-CODE";
 const THEME_KEY = "rcsk-theme";
 
 /* ---------- 主题 ---------- */
