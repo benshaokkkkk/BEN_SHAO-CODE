@@ -1,4 +1,6 @@
 # 重生之搞机之王
+![Uploading image.png…]()
+
 
 Minecraft **1.21.1** · NeoForge **21.1.268** · 以 Create **6.0.10** 为核心
 
