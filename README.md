@@ -16,7 +16,7 @@
 
 ## 下载安装
 
-在 [Releases](../../releases) 页面下载 `重生之搞机之王-1.1.0-by.mrpack`，**直接拖进 PCL2 / HMCL** 启动器窗口，按提示确认安装即可。
+在 [Releases](../../releases) 页面下载 `chongsheng-gaoji-zhiwang-1.1.0-by.mrpack`，**直接拖进 PCL2 / HMCL** 启动器窗口，按提示确认安装即可。
 
 首次启动会自动从 Modrinth 下载模组（PCL2 内可切换下载源）。两个 FTB 模组（FTB Library、FTB Ultimine 连锁破坏）来自 CurseForge，已内置在包内，无需联网下载。
 
@@ -49,4 +49,4 @@
 - KubeJS 网页服务已关闭，并清空了泄露的 auth 密钥
 - 新增 `.gitignore`
 
-> **1.1.0-by 的 `.mrpack` 已发布**：在 [Releases](../../releases) 页面下载 `重生之搞机之王-1.1.0-by.mrpack`，拖进 PCL2 / HMCL 安装即可。
+> **1.1.0-by 的 `.mrpack` 已发布**：在 [Releases](../../releases) 页面下载 `chongsheng-gaoji-zhiwang-1.1.0-by.mrpack`，拖进 PCL2 / HMCL 安装即可。
