@@ -4,7 +4,7 @@ Minecraft **1.21.1** · NeoForge **21.1.268** · 以 Create **6.0.10** 为核心
 
 ## 下载安装
 
-在 [Releases](../../releases) 页面下载 `重生之搞机之王-1.0.0.mrpack`，**直接拖进 PCL2 / HMCL** 启动器窗口，按提示确认安装即可。
+在 [Releases](../../releases) 页面下载 `chongsheng-gaoji-zhiwang-1.0.0.mrpack`，**直接拖进 PCL2 / HMCL** 启动器窗口，按提示确认安装即可。
 
 首次启动会自动从 Modrinth 下载模组（PCL2 内可切换下载源）。
 
