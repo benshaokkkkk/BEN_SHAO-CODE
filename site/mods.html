@@ -65,10 +65,11 @@ function render(list){
   count.textContent=`共 ${list.length} / 46 个`;
 }
 (async()=>{
+  /* 等待 deferred 的 main.js 就绪（提供 __loadMods） */
+  if(!window.__loadMods) await new Promise(r=>window.addEventListener("load",r));
   try{
-    const res=await fetch("mods_data.json");
-    if(!res.ok) throw new Error(res.status);
-    const MODS=await res.json();
+    const MODS=await window.__loadMods();
+    if(!MODS.length) throw new Error("empty");
     const q0=new URLSearchParams(location.search).get("q");
     const inp=document.getElementById("modsearch");
     if(q0) inp.value=q0;

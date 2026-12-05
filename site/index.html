@@ -120,6 +120,39 @@ document.querySelectorAll(".gal figure").forEach(f=>f.addEventListener("click",(
   document.getElementById("lbimg").src=f.querySelector("img").src;
   document.getElementById("lightbox").style.display="flex";}));
 document.getElementById("lightbox").addEventListener("click",function(){this.style.display="none"});
+
+/* ===== 徽章与统计：访问时实时同步 MC-CODE 仓库数据 ===== */
+(async()=>{
+  try{
+    const [manR,packR]=await Promise.all([
+      fetch("https://raw.githubusercontent.com/benshaokkkkk/MC-CODE/main/source/mods.manifest.json"),
+      fetch("https://raw.githubusercontent.com/benshaokkkkk/MC-CODE/main/source/pack.json"),
+    ]);
+    if(!manR.ok||!packR.ok) return;
+    const man=await manR.json(), pack=await packR.json();
+    if(!window.__loadMods) await new Promise(r=>addEventListener("load",r));
+    const mods=await window.__loadMods();
+
+    /* 徽章栏 */
+    const tags=document.querySelectorAll(".badges .tag");
+    const dep=pack.dependencies||{};
+    if(tags[0]) tags[0].textContent="Minecraft "+(dep.minecraft||tags[0].textContent.slice(10));
+    if(tags[1]) tags[1].textContent="NeoForge "+(dep.neoforge||tags[1].textContent.slice(8));
+    if(tags[3]) tags[3].textContent=mods.length+" 个模组";
+
+    /* 统计卡（若数字滚动尚未触发，同步更新 data-n） */
+    const els=document.querySelectorAll(".stat b");
+    const nPerf=mods.filter(m=>m.cat==="性能优化").length;
+    const nEco=mods.filter(m=>m.cat==="机械生态").length;
+    const nBun=mods.filter(m=>m.src==="内置").length;
+    if(els.length===4){
+      const vals=[mods.length, nEco, nPerf, nBun];
+      els.forEach((el,i)=>{el.dataset.n=vals[i]; el.textContent=vals[i];});
+      const labels=document.querySelectorAll(".stat span");
+      if(labels[1]) labels[1].textContent="机械动力及附属";
+    }
+  }catch(e){/* 预览环境无网络：保留静态值 */}
+})();
 </script>
 </body>
 </html>
