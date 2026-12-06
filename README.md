@@ -10,33 +10,35 @@
 
 **Minecraft 1.21.1 · NeoForge 21.1.268 · 以 Create 6.0.10 为核心**
 
-**50 个模组 · 机械动力及 15 个附属 · Tectonic 新地形**
+**54 个模组 · 机械动力及 15 个附属 · Tectonic 新地形 · FTB 任务系统**
 
 </div>
 
 ## 下载安装
 
-在 [Releases](../../releases) 页面下载正式版 `chongsheng-gaoji-zhiwang-1.2.0.mrpack`（或测试版 `…-1.1.0-by.mrpack` / `…-1.2.0-yp.mrpack`），**直接拖进 PCL2 / HMCL** 启动器窗口，按提示确认安装即可。
+在 [Releases](../../releases) 页面下载正式版 `chongsheng-gaoji-zhiwang-1.3.0.mrpack`（或测试版 `…-1.2.0-yp.mrpack` / `…-1.3.0-yp.mrpack`），**直接拖进 PCL2 / HMCL** 启动器窗口，按提示确认安装即可。
 
-首次启动会自动从 Modrinth 下载模组（PCL2 内可切换下载源）。两个 FTB 模组（FTB Library、FTB Ultimine 连锁破坏）来自 CurseForge，已内置在包内，无需联网下载。
+首次启动会自动下载模组（Modrinth 直链为主，PCL2 内可切换下载源）。6 个模组（FTB Library、FTB Ultimine 连锁破坏、FTB 任务、FTB 团队、旅人标题、YUNG's API）走 CurseForge 直链，同样安装时自动下载。
 
 ## 源码
 
 仓库主分支是整合包源码，见 [`source/`](source/)：
 
-- `config/`、`defaultconfigs/` — 模组配置
+- `config/` — 模组配置
 - `kubejs/` — 脚本与资源
 - `options.txt` — 游戏设置
-- `mods.manifest.json` — 50 个模组的清单、校验值与下载地址
+- `PCL/` — PCL 启动器实例元数据
+- `shaderpacks/` — 光影设置存根（光影 zip 不随包分发）
+- `mods.manifest.json` — 54 个模组的清单、校验值与下载地址
 - `pack.json` — 版本、加载器、包图标
 
 重新打包方法见 [`source/README.md`](source/README.md)。
 
 ## 内容
 
-- 50 个模组：机械动力本体及 15 个附属（新增终极工厂、鸡蛋产线）、Tectonic + Lithostitched 新地形生成、性能优化（钠 / 实体剔除 / FerriteCore / ModernFix / Lithium / ImmediatelyFast / Clumps）、Colorwheel（光影兼容）、Polymorph（配方冲突修复）、小地图、JEI、KubeJS 等
-- Complementary Reimagined r5.10 光影
-- 2 个 FTB 模组（连锁破坏、FTB Library）Modrinth 无源，已内置在 overrides
+- 54 个模组：机械动力本体及 15 个附属、Tectonic + Lithostitched 新地形生成、**FTB 任务系统（任务 + 团队）与旅人标题**、性能优化（钠 / 实体剔除 / FerriteCore / ModernFix / Lithium / ImmediatelyFast / Clumps）、Colorwheel（光影兼容）、Polymorph（配方冲突修复）、小地图、JEI、KubeJS 等
+- Complementary Reimagined r5.10 光影设置已含，光影 zip 本体不随包分发（需自行下载放入 `shaderpacks/`）
+- KubeJS 网页服务保持关闭（安全加固）
 
 ## by版本（1.1.0-by · 轻量高帧版）
 
@@ -81,8 +83,8 @@
 
 ### 宣传站自动同步（无需手工维护）
 
-官网 [wecccfk.github.io](https://wecccfk.github.io) 每 30 分钟自动同步本仓库：
+官网 [wecccfk.github.io](https://wecccfk.github.io) 实时读取本仓库数据：
 
-- Releases（版本号 / 日期 / 按发布时间排序 / 下载直链 / SHA1）→ 下载页 + 更新日志
-- `pack.json` / `mods.manifest.json` → 首页徽章 + 模组图鉴 + AI 助手「大鹏鸟」
-- 发布新 Release 后无需改动网站，约 30 分钟内全站自动跟进
+- Releases API（版本号 / 日期 / 排序 / 下载直链 / SHA1）→ 下载页（每 5 分钟自动刷新）+ 更新日志
+- `pack.json` / `mods.manifest.json`（raw 实时读取）→ 首页徽章 + 模组图鉴 + AI 助手「大鹏鸟」
+- 发布新 Release / 推送 main 后，访客侧几分钟内全站自动跟进，无需改动网站
