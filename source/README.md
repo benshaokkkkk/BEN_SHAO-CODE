@@ -13,7 +13,7 @@ kubejs/              KubeJS 脚本与资源
   startup_scripts/   启动脚本
 shaderpacks/         光影设置存根（光影 zip 本体不随包分发）
 options.txt          游戏内设置
-mods.manifest.json   模组清单（54 个，含 SHA1 / 下载地址）
+mods.manifest.json   模组清单（52 个，含 SHA1 / 下载地址）
 pack.json            整合包元数据（版本、加载器、材质包清单）
 ```
 
@@ -41,7 +41,17 @@ pack.json            整合包元数据（版本、加载器、材质包清单�
 - Complementary Reimagined r5.10 光影 zip 本体（`shaderpacks/` 内仅保留设置存根，光影请自行下载放入）
 - 原版客户端 jar（启动器自动下载）
 
-## 本版说明（1.3.0）
+## 本版说明（1.3.1）
+
+- 52 个模组全部走下载源（46 个 Modrinth + 6 个 CurseForge 直链），`bundledMods` 为 0
+- 以 1.3.0 为基础卸载 2 个内容型模组：机械动力：筛子（CreateSifter）、机械动力：物品附加（Create Stuff & Additions），玩法与 YP 1.3.0 完全一致
+- 保留 by 版本 7 个性能 / 修复模组：FerriteCore、ModernFix、Lithium、ImmediatelyFast、Clumps、Colorwheel、Polymorph
+- 清理两个模组的专属配置：`createsifter-client.toml`、`createsifter-server.toml`、`create-stuff-additions.toml`，以及 Jade / JEI 排序文件中的残留条目
+- 服务器版（Release 附件 `…-1.3.1-server.zip`）：剔除 9 个纯客户端模组（Iris、Sodium、EntityCulling、ImmediatelyFast、Colorwheel、Searchables、IMBlocker、Controlling、MouseTweaks），共 43 个模组，预装 NeoForge 21.1.268
+- KubeJS 网页服务保持关闭（`enabled: false`，auth 已清空）
+- 材质包引用清空（`resourcePacks: [""]`），光影 zip 不随包分发
+
+## 1.3.0 说明
 
 - 54 个模组全部走下载源（48 个 Modrinth + 6 个 CurseForge 直链），`bundledMods` 为 0
 - 玩法以 YP 1.3.0 为基础：新增「FTB 任务」「FTB 团队」「旅人标题」「YUNG's API」

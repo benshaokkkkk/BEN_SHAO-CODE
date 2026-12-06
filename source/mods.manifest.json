@@ -201,17 +201,6 @@
       "url": "https://cdn.modrinth.com/data/LNytGWDc/versions/UjX6dr61/create-1.21.1-6.0.10.jar"
     },
     {
-      "name": "机械动力：物品附加",
-      "file": "mods/create-stuff-additions_neoforge-1.21.1_v2.1.5a.jar",
-      "originalName": "create-stuff-additions_neoforge-1.21.1_v2.1.5a.jar",
-      "sha1": "20b78216fcc33c0b3e7fc4b572c7d3c0cb07a26c",
-      "size": 1075620,
-      "source": "modrinth",
-      "project": "aq9qUUQG",
-      "version": "2.1.5.a",
-      "url": "https://cdn.modrinth.com/data/aq9qUUQG/versions/jsZVY2a0/create-stuff-additions_neoforge-1.21.1_v2.1.5a.jar"
-    },
-    {
       "name": "机械动力：生物科技",
       "file": "mods/create_biotech-1.21.1-2.0.1.jar",
       "originalName": "create_biotech-1.21.1-2.0.1.jar",
@@ -287,17 +276,6 @@
       "project": "sH9tXU9f",
       "version": "3.0.0-1.21.1",
       "url": "https://cdn.modrinth.com/data/sH9tXU9f/versions/rLn2bDVE/createliquidfuel-3.0.0-1.21.1.jar"
-    },
-    {
-      "name": "机械动力：筛子",
-      "file": "mods/createsifter-1.21.1-2.3.0.jar",
-      "originalName": "createsifter-1.21.1-2.3.0.jar",
-      "sha1": "4cd4866a74e7da5b5d4a84ec5757ceeb17cf80f1",
-      "size": 709755,
-      "source": "modrinth",
-      "project": "r018adCw",
-      "version": "1.21.1-2.3.0",
-      "url": "https://cdn.modrinth.com/data/r018adCw/versions/Z5bTlA6P/createsifter-1.21.1-2.3.0.jar"
     },
     {
       "name": "createultimine-1.21.1-neoforge-1.4.0.jar",

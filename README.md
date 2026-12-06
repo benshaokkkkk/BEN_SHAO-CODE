@@ -10,13 +10,15 @@
 
 **Minecraft 1.21.1 · NeoForge 21.1.268 · 以 Create 6.0.10 为核心**
 
-**54 个模组 · 机械动力及 15 个附属 · Tectonic 新地形 · FTB 任务系统**
+**52 个模组 · 机械动力及 13 个附属 · Tectonic 新地形 · FTB 任务系统**
 
 </div>
 
 ## 下载安装
 
-在 [Releases](../../releases) 页面下载正式版 `chongsheng-gaoji-zhiwang-1.3.0.mrpack`（或测试版 `…-1.2.0-yp.mrpack` / `…-1.3.0-yp.mrpack`），**直接拖进 PCL2 / HMCL** 启动器窗口，按提示确认安装即可。
+在 [Releases](../../releases) 页面下载正式版 `chongsheng-gaoji-zhiwang-1.3.1.mrpack`（或测试版 `…-1.3.0-yp.mrpack`），**直接拖进 PCL2 / HMCL** 启动器窗口，按提示确认安装即可。
+
+**开服**：同页下载 `chongsheng-gaoji-zhiwang-1.3.1-server.zip`（服务器版，已预装 NeoForge 21.1.268 + 43 个服务端模组），解压后双击 `run.bat`（Linux 用 `./run.sh`）即可开服，需 Java 21，详见包内《开服说明.txt》。
 
 首次启动会自动下载模组（Modrinth 直链为主，PCL2 内可切换下载源）。6 个模组（FTB Library、FTB Ultimine 连锁破坏、FTB 任务、FTB 团队、旅人标题、YUNG's API）走 CurseForge 直链，同样安装时自动下载。
 
@@ -29,16 +31,24 @@
 - `options.txt` — 游戏设置
 - `PCL/` — PCL 启动器实例元数据
 - `shaderpacks/` — 光影设置存根（光影 zip 不随包分发）
-- `mods.manifest.json` — 54 个模组的清单、校验值与下载地址
+- `mods.manifest.json` — 52 个模组的清单、校验值与下载地址
 - `pack.json` — 版本、加载器、包图标
 
 重新打包方法见 [`source/README.md`](source/README.md)。
 
 ## 内容
 
-- 54 个模组：机械动力本体及 15 个附属、Tectonic + Lithostitched 新地形生成、**FTB 任务系统（任务 + 团队）与旅人标题**、性能优化（钠 / 实体剔除 / FerriteCore / ModernFix / Lithium / ImmediatelyFast / Clumps）、Colorwheel（光影兼容）、Polymorph（配方冲突修复）、小地图、JEI、KubeJS 等
+- 52 个模组：机械动力本体及 13 个附属、Tectonic + Lithostitched 新地形生成、**FTB 任务系统（任务 + 团队）与旅人标题**、性能优化（钠 / 实体剔除 / FerriteCore / ModernFix / Lithium / ImmediatelyFast / Clumps）、Colorwheel（光影兼容）、Polymorph（配方冲突修复）、小地图、JEI、KubeJS 等
 - Complementary Reimagined r5.10 光影设置已含，光影 zip 本体不随包分发（需自行下载放入 `shaderpacks/`）
 - KubeJS 网页服务保持关闭（安全加固）
+
+## 1.3.1 更新说明
+
+- 以 1.3.0 为基础，卸载 by 回归件中仅有的 2 个内容型模组：机械动力：筛子（CreateSifter）、机械动力：物品附加（Create Stuff & Additions）
+- 保留 7 个性能 / 修复件：FerriteCore、ModernFix、Lithium、ImmediatelyFast、Clumps、Colorwheel、Polymorph
+- 共 52 个模组（46 Modrinth + 6 CurseForge），玩法与 1.3.0-yp 完全一致
+- 新增服务器版 `…-1.3.1-server.zip`（43 个服务端模组，解压即开）
+- 清理两个模组的专属配置（含 Jade / JEI 中的残留条目）
 
 ## by版本（1.1.0-by · 轻量高帧版）
 
