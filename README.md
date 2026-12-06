@@ -75,7 +75,6 @@
 
 ### 提交规范
 
-- 提交身份统一使用：`wecccFK <wecccFK@users.noreply.github.com>`
 - 提交信息用中文，格式为「类型：描述」，类型包括：`新增` / `修复` / `调整` / `清理` / `文档` / `打包`
 - 一次提交只做一件事；打包发版单独提交
 - 材质包不随包分发：`pack.json` 的 resourcepacks 保持 `[]`、`options.txt` 的 resourcePacks 保持 `[""]`
